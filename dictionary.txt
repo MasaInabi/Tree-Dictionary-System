@@ -1,0 +1,14 @@
+Apple;fruit;تفاحة;eat apple;Noun
+Big;Large in size;كبير;The house is big;Adjective
+Book;Pages with text;كتاب;Read a book;Noun
+Boy;A male child;ولد;The boy is playing;Noun
+Call;animal;سيارة;cat play;Verb
+Car;animal;سيارة;cat play;Noun
+Cat;animal;قط;cat play;Noun
+Eat;Consume food;يأكل;I eat bread;Verb
+Girl;A female child;بنت;The girl is reading;Noun
+Orange;fruit;برتقال;eat orange;Noun
+Read;Look at written words;يقرأ;She reads a book;Verb
+Small;Not big;صغير;The cat is small;Adjective
+Teacher;A person who teaches;معلم;The teacher explains the lesson;Noun
+Write;Put words on paper;يكتب;I write homework;Verb
